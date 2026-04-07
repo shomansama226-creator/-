@@ -1,0 +1,35 @@
+{
+  "title": "لعبهه",
+  "date": "4/7/26",
+  "description": {},
+  "license": {
+    "en": "Licensed under a Creative Commons license <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "en"
+  ],
+  "mainFile": "_____.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 11,
+  "totalSize": 332843,
+  "files": [
+    "_____.jclic",
+    "_____.jclic.js",
+    "bee-resized.jpg",
+    "camel-resized.jpg",
+    "cat-resized.jpg",
+    "cow.jpg",
+    "dog.jpg",
+    "favicon.ico",
+    "hourse.jpg",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
